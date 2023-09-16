@@ -2,4 +2,4 @@
 
 ### 1. Escolha de Arquitetura:
 
-A arquitetura escolhida é formada pela combinação de três elementos chave: Apache NiFi, Apache Kafka e FHIRbase.
+A arquitetura escolhida é formada pela combinação de três elementos chave: [Apache NiFi](https://github.com/fellrock/munai-technical-test/wiki/Apache-NiFi), Apache Kafka e FHIRbase.
