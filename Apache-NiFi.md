@@ -1,5 +1,3 @@
-## [Voltar](https://github.com/fellrock/munai-technical-test/wiki)
-
 ### Descrição: 
  
 
